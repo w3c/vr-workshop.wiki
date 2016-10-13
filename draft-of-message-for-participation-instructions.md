@@ -10,9 +10,9 @@ To make sure we make the best use of our two days, we would like to strongly enc
 
 * get familiar with the agenda and the expected goals of each session: https://www.w3.org/2016/06/vr-workshop/schedule.html
 
-* the second day of the workshop has two open one-hour sessions for discussions in smaller groups; if you are interested to suggest topics for discussions, please add them to https://docs.google.com/document/d/1HxnxffzFvbigg_xH4180ROKH1eNNkgLWlCpw_FhH1uQ/edit# 
+* the second day of the workshop has two open one-hour sessions for discussions in smaller groups; if you are interested to suggest topics for discussions, please add them to https://docs.google.com/document/d/1HxnxffzFvbigg_xH4180ROKH1eNNkgLWlCpw_FhH1uQ/
 
-* because VR is much better experienced than talked about, we encourage anyone with demos worth sharing to come prepared to show them; the last hour of the first day will be dedicated to this. Again, in order to facilitate identification of what demos will be available from whom, we encourage you to document them in another Google Doc, https://docs.google.com/document/d/1opAAH6CZhxx5F6c9bvISphHF58ZLE7dS4mJKQDQKRDQ/edit#heading=h.i559folphao5
+* because VR is much better experienced than talked about, we encourage anyone with demos worth sharing to come prepared to show them; the last hour of the first day will be dedicated to this. Again, in order to facilitate identification of what demos will be available from whom, we encourage you to document them in another Google Doc, https://docs.google.com/document/d/1opAAH6CZhxx5F6c9bvISphHF58ZLE7dS4mJKQDQKRDQ/
 
 We will also be minuting the discussions during the day using another Google Doc; while we will encourage everyone to help with minuting, we would like to have at least one designated person for each session to serve as a scribe. If you are so inclined, please contact Dom <dom@w3.org> to volunteer for a given session — if we don't have to find scribes during the workshop, it will be that much more time available for discussions and exchanges.
 
